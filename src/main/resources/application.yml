@@ -1,1 +1,3 @@
-spring.application.name=movie-reservation-system
+spring:
+  application:
+    name: movie-reservation-system
