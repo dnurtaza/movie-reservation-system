@@ -10,21 +10,27 @@
 	</parent>
 	<groupId>com.github.dnurtaza</groupId>
 	<artifactId>movie-reservation-system</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
-	<url/>
+	<version>0.0.1</version>
+	<name>movie-reservation-system</name>
+	<description>The Backend system for a movie reservation service.</description>
+	<url>https://github.com/dnurtaza/movie-reservation-system</url>
 	<licenses>
-		<license/>
+		<license>
+			<name>MIT License</name>
+			<url>https://opensource.org/licenses/MIT</url>
+		</license>
 	</licenses>
 	<developers>
-		<developer/>
+		<developer>
+			<id>dnurtaza</id>
+			<name>Daniyal Nurtaza</name>
+			<url>https://github.com/dnurtaza</url>
+		</developer>
 	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
+		<connection>scm:git:https://github.com/dnurtaza/markdown-notes.git</connection>
+		<developerConnection>scm:git:https://github.com/dnurtaza/markdown-notes.git</developerConnection>
+		<url>https://github.com/dnurtaza/markdown-notes</url>
 	</scm>
 	<properties>
 		<java.version>25</java.version>
